@@ -55,7 +55,7 @@ A Python machine learning project that predicts whether an electrical power grid
 ![p2 Boxplot](plots/p2_boxplot.png)
 
 ### Feature Correlation Heatmap
-![Correlation Heatmap](plots/correlation_heatmap.jpeg)
+![Correlation Heatmap](plots/correlation_heatmap.png)
 
 ### Naive Bayes Confusion Matrix
 ![Naive Bayes Confusion Matrix](plots/nb_confusion_matrix.png)
